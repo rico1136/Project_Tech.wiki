@@ -8,6 +8,7 @@ Deze Wiki ondersteund het proces van de dating app JOME.
 * [1.4 Features](https://github.com/rico1136/Project_Tech/wiki/1.4-Features)
 * [1.5 Tijdlijn](https://github.com/rico1136/Project_Tech/wiki/1.5-Tijdlijn)
 
+
 * [2.0 Opzet individueel](https://github.com/rico1136/Project_Tech/wiki/2.0-Opzet-individueel)
 * [2.1 Rico Zethof](https://github.com/rico1136/Project_Tech/wiki/2.1-Rico-Zethof)
 * [2.2 Giovanni Kaaijk](https://github.com/rico1136/Project_Tech/wiki/2.2-Giovanni-Kaaijk)
@@ -15,5 +16,6 @@ Deze Wiki ondersteund het proces van de dating app JOME.
 * [2.4 Harm van Verseveld](https://github.com/rico1136/Project_Tech/wiki/2.4-Harm-van-Verseveld)
 * [2.5 Joan Padolina](https://github.com/rico1136/Project_Tech/wiki/2.5-Joan-Padolina)
 * [2.6 Coen Mathijssen](https://github.com/rico1136/Project_Tech/wiki/2.6-Coen-Mathijssen)
+
 
 * [3.0 MoSCoW](https://github.com/rico1136/Project_Tech/wiki/3.0-MoSCoW)
