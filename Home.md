@@ -1,5 +1,5 @@
 Deze Wiki ondersteund het proces van de dating app JOME.
-
+Voor volledig onderzoek van deze app verwijzen we jullie door naar : [Onderzoek](https://github.com/joanpadolina/Project_Tech/wiki)
 ### Table of Content
 * [1.0 Introductie van ons team](https://github.com/rico1136/Project_Tech/wiki/1.0-Introductie-van-ons-team)
 * [1.1 Hoe komen wij samen?](https://github.com/rico1136/Project_Tech/wiki/1.1-Hoe-komen-wij-samen%3F)
